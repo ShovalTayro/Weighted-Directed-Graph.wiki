@@ -10,4 +10,4 @@ On this project we have 3 main packages:
 The graph implementation is based on an  effective compact representation
 The interface supports a large number of nodes (over 100,000) and 10 times edges  build at a time of less than ten seconds.
 
-
+<img width="627" alt="wik" src="https://user-images.githubusercontent.com/57350330/71557504-b246f880-2a4f-11ea-8e5f-7d8f164b8600.png">
