@@ -1,0 +1,13 @@
+ Welcome to the Ex2_oop wiki! /** This project wrote in java code using eclipse.
+In this project we built a data- structure representing :  a weighted directed graph.
+The graph is build from nodes and edges connecting between nodes.
+The weight represent "the price" u pay to pass at a certain vertex or edge.
+On this project we have 3 main packages: 
+1.DataStructure : these package  is the foundemant of the entire project , in thie package you can build and create vertices and graphs.
+2. algorithms – on this package you can make several algorithms on a graph as like save the graph to file , read a graph  from a file , find the shortest path between two nodes etc.
+3. gui- this  package gave you the option to draw the graph usin jframe , you can also draw the result of some algorithms above.
+*in this project we also have Junit tests so you can learn from them ans see how this project runs.
+The graph implementation is based on an  effective compact representation
+The interface supports a large number of nodes (over 100,000) and 10 times edges  build at a time of less than ten seconds.
+
+
