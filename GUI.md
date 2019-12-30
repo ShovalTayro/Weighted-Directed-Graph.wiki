@@ -19,3 +19,8 @@ example of save to file:
 
 Example of load from file:
 ![load](https://user-images.githubusercontent.com/57350330/71583468-3ca65f80-2b17-11ea-916e-bae86c197809.jpeg)
+Example for shortest path:
+![shortest](https://user-images.githubusercontent.com/57350330/71583494-63fd2c80-2b17-11ea-8073-9ae6c2459b27.jpeg)
+Example for TSP:
+![tsp2](https://user-images.githubusercontent.com/57350330/71583501-66f81d00-2b17-11ea-98c0-ca8a68462266.jpeg)
+![tsp1](https://user-images.githubusercontent.com/57350330/71583502-66f81d00-2b17-11ea-97c0-1a15467e2716.jpeg)
