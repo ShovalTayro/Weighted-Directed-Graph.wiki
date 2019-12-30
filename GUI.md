@@ -14,6 +14,7 @@ examples of drawing a graph :
 ![bar1](https://user-images.githubusercontent.com/57350330/71583315-90647900-2b16-11ea-85f0-c1d3e1db0c6a.jpeg)
 
 
-
+example of save to file:
+![save](https://user-images.githubusercontent.com/57350330/71583431-1385cf00-2b17-11ea-8140-5916f65e696f.jpeg)
 
 
