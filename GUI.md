@@ -9,7 +9,7 @@ There  are two main options on the bar : File , Algo.
 In File bar you have the option to make the following algorithm on your graph: save , load , drawGraph.
 In Algo  bar you have the option to make the following algorithms : ShortestPath , ShortestPathDist , isConnected , TSP.
 
-examples of drawing a graph :
+Examples of drawing a graph :
 
 ![bar1](https://user-images.githubusercontent.com/57350330/71583315-90647900-2b16-11ea-85f0-c1d3e1db0c6a.jpeg)
 
@@ -17,4 +17,5 @@ examples of drawing a graph :
 example of save to file:
 ![save](https://user-images.githubusercontent.com/57350330/71583431-1385cf00-2b17-11ea-8140-5916f65e696f.jpeg)
 
-
+Example of load from file:
+![load](https://user-images.githubusercontent.com/57350330/71583468-3ca65f80-2b17-11ea-916e-bae86c197809.jpeg)
