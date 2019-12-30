@@ -1,0 +1,18 @@
+This package give you the option to draw your graph ,  make the algorithms on your graph and see what changed after some of the algorithms.
+For drawing the graph we use JFrame of java using JOptionPane ("https://alvinalexander.com/java/joptionpane-showinputdialog-examples").
+When running the gui on your graph a window will show up with your graph.
+The nodes of the graph are red , the edges and the weight of the edges are black.
+On every edge we have a yellow point , this point show us the direction of the edge , the point is close to the destination of the edge. 
+When activating the algorithms tsp and shortest path there will be a change on the graph . 
+The edges color that contains in the answer of the algorithms will change to blue. 
+There  are two main options on the bar : File , Algo.
+In File bar you have the option to make the following algorithm on your graph: save , load , drawGraph.
+In Algo  bar you have the option to make the following algorithms : ShortestPath , ShortestPathDist , isConnected , TSP.
+
+examples of drawing a graph :
+
+
+
+
+
+
