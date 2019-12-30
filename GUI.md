@@ -11,6 +11,7 @@ In Algo  bar you have the option to make the following algorithms : ShortestPath
 
 examples of drawing a graph :
 
+![bar1](https://user-images.githubusercontent.com/57350330/71583315-90647900-2b16-11ea-85f0-c1d3e1db0c6a.jpeg)
 
 
 
