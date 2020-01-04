@@ -26,6 +26,6 @@ Example for TSP:
 ![tsp2](https://user-images.githubusercontent.com/57350330/71583501-66f81d00-2b17-11ea-98c0-ca8a68462266.jpeg)
 
 
-** in the gui  you lso have the way to add node or edge and remove edge from the graph.
-when using one of this algorithms the gui wil update immediately.
+** in the gui  you can also  add node or edge and remove edge from the graph, using the add and remove from the data structure of the grapph.
+when using one of this methods the gui will update immediately.
 we use thread for checking when there is a change on the graph and repaint when necessary.
