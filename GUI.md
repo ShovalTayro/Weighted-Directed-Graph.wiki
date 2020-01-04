@@ -24,3 +24,8 @@ Example for shortest path:
 Example for TSP:
 ![tsp1](https://user-images.githubusercontent.com/57350330/71583502-66f81d00-2b17-11ea-97c0-1a15467e2716.jpeg)
 ![tsp2](https://user-images.githubusercontent.com/57350330/71583501-66f81d00-2b17-11ea-98c0-ca8a68462266.jpeg)
+
+
+** in the gui  you lso have the way to add node or edge and remove edge from the graph.
+when using one of this algorithms the gui wil update immediately.
+we use thread for checking when there is a change on the graph and repaint when necessary.
