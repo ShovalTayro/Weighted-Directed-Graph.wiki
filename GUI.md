@@ -6,7 +6,7 @@ On every edge we have a yellow point , this point show us the direction of the e
 When activating the algorithms tsp and shortest path there will be a change on the graph . 
 The edges color that contains in the answer of the algorithms will change to blue. 
 There  are two main options on the bar : File , Algo.
-In File bar you have the option to make the following algorithm on your graph: save , load , drawGraph.
+In File bar you have the option to make the following algorithm on your graph: save , load , drawGraph , addNode , add edge , remove edge.
 In Algo  bar you have the option to make the following algorithms : ShortestPath , ShortestPathDist , isConnected , TSP.
 
 Examples of drawing a graph :
